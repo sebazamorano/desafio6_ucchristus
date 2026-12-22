@@ -1,0 +1,121 @@
+﻿derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Regular,Dato: «Sin dolor de pecho ni falta de aire». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-002,Otra,Regular,Dato: «Evaluación de rinitis alérgica estacional». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-003,Salud mental,Regular,"Dato: «consulta por técnicas de manejo, sin ideas de hacerse daño». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-004,Traumatología,Regular,"Dato: «Control posoperatorio de rodilla a los seis meses, sin dolor». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-005,Otra,Preferente,Dato: «Mareos con zumbido en el oído izquierdo y pérdida progresiva». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-006,Gastroenterología,Urgente,Dato: «Vómitos con sangre y dolor abdominal intenso desde anoche». sangrado digestivo explícito. Validar humanamente.,media
+DER-007,Gastroenterología,Preferente,Dato: «Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-008,Cardiología,Regular,"Dato: «Control anual de paciente con hipertensión bien controlada, sin dolor». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-009,Dermatología,Regular,"Dato: «Verrugas en las manos, sin dolor ni sangrado». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-010,Salud mental,Urgente,Dato: «Refiere ideas de quitarse la vida con un plan definido». ideas suicidas con plan. Validar humanamente.,media
+DER-011,Cardiología,Regular,Dato: «Sin dolor de pecho ni falta de aire». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-012,Salud mental,Regular,"Dato: «Control de depresión estable con tratamiento, sin cambios recientes». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-013,Cardiología,Regular,"Dato: «Solicita certificado de aptitud para actividad física, sin síntomas». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-014,Dermatología,Regular,"Dato: «Verrugas en las manos, sin dolor ni sangrado». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-015,Traumatología,Urgente,"Dato: «Fractura expuesta de tibia tras una caída, con sangrado y». fractura expuesta. Validar humanamente.",media
+DER-016,Traumatología,Preferente,"Dato: «Dolor de hombro persistente que limita el trabajo, sin mejoría». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-017,Salud mental,Regular,"Dato: «Control de depresión estable con tratamiento, sin cambios recientes». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-018,Otra,Regular,Dato: «Evaluación de rinitis alérgica estacional». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-019,Dermatología,Regular,"Dato: «Control de dermatitis atópica estable con crema, sin brotes recientes». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-020,Otra,Preferente,Dato: «Bocio que creció en los últimos meses con dificultad leve». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-021,Salud mental,Regular,"Dato: «Control de depresión estable con tratamiento, sin cambios recientes». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-022,Dermatología,Regular,Dato: «Acné leve». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-023,Dermatología,Urgente,Dato: «Erupción extensa con fiebre alta y ampollas en la boca». erupción extensa con fiebre y ampollas en mucosas. Validar humanamente.,media
+DER-024,Traumatología,Preferente,Dato: «Dolor de rodilla derecha con bloqueo al caminar desde hace». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-025,Gastroenterología,Regular,"Dato: «Control de colon irritable estable, sin sangrado». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-026,Cardiología,Urgente,Dato: «Desmayo súbito esta mañana con palpitaciones intensas». desmayo con palpitaciones. Validar humanamente.,media
+DER-027,Gastroenterología,Urgente,Dato: «Deposiciones negras y mareos desde hace dos días». posible sangrado digestivo con señal acompañante. Validar humanamente.,media
+DER-028,Salud mental,Regular,"Dato: «consulta por técnicas de manejo, sin ideas de hacerse daño». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-029,Gastroenterología,Regular,"Dato: «Control de colon irritable estable, sin sangrado». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-030,Salud mental,Preferente,"Dato: «Ánimo bajo y poco sueño desde hace tres meses, sin». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-031,Salud mental,Preferente,Dato: «Crisis de angustia cada semana con temor a salir de». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-032,Salud mental,Regular,"Dato: «consulta por técnicas de manejo, sin ideas de hacerse daño». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-033,Dermatología,Regular,"Dato: «Control de dermatitis atópica estable con crema, sin brotes recientes». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-034,Gastroenterología,Urgente,Dato: «Vómitos con sangre y dolor abdominal intenso desde anoche». sangrado digestivo explícito. Validar humanamente.,media
+DER-035,Traumatología,Urgente,"Dato: «Fractura expuesta de tibia tras una caída, con sangrado y». fractura expuesta. Validar humanamente.",media
+DER-036,Otra,Preferente,Dato: «Bocio que creció en los últimos meses con dificultad leve». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-037,Traumatología,Preferente,Dato: «Dolor de rodilla izquierda con bloqueo al caminar desde hace». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-038,Otra,Preferente,Dato: «Mareos con zumbido en el oído izquierdo y pérdida progresiva». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-039,Gastroenterología,Urgente,Dato: «Deposiciones negras y mareos desde hace tres días». posible sangrado digestivo con señal acompañante. Validar humanamente.,media
+DER-040,Cardiología,Urgente,Dato: «Paciente con dolor torácico opresivo en reposo desde hace 2». dolor torácico opresivo en reposo con síntomas. Validar humanamente.,media
+DER-041,Traumatología,Regular,"Dato: «Control posoperatorio de rodilla a los ocho meses, sin dolor». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-042,Dermatología,Preferente,Dato: «Psoriasis extensa que no responde al tratamiento tópico y afecta». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-043,Cardiología,Urgente,Dato: «Desmayo súbito esta mañana con palpitaciones intensas». desmayo con palpitaciones. Validar humanamente.,media
+DER-044,Gastroenterología,Regular,"Dato: «Solicita colonoscopía de tamizaje a los 50 años, sin síntomas». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-045,Otra,Regular,Dato: «Consulta por miopía y control de la vista». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-046,Cardiología,Preferente,"Dato: «Soplo cardíaco nuevo en el control, sin síntomas». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-047,Dermatología,Regular,Dato: «Acné leve». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-048,Cardiología,Preferente,"Dato: «Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-049,Traumatología,Preferente,Dato: «Dolor lumbar con irradiación a la pierna hace seis semanas». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-050,Salud mental,Urgente,Dato: «Refiere ideas de quitarse la vida con un plan definido». ideas suicidas con plan. Validar humanamente.,media
+DER-051,Gastroenterología,Preferente,Dato: «Dolor abdominal recurrente y baja de peso de 4 kg». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-052,Cardiología,Revisión humana,"Dato: «Control anual de colesterol elevado, sin síntomas». destino ambiguo o sin evidencia suficiente. Validar humanamente.",baja
+DER-053,Gastroenterología,Preferente,Dato: «Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-054,Gastroenterología,Preferente,Dato: «Dolor abdominal recurrente y baja de peso de 4 kg». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-055,Traumatología,Preferente,Dato: «Dolor lumbar con irradiación a la pierna hace seis semanas». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-056,Otra,Preferente,Dato: «Bocio que creció en los últimos meses con dificultad leve». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-057,Cardiología,Regular,Dato: «Sin dolor de pecho ni falta de aire». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-058,Gastroenterología,Regular,"Dato: «Reflujo ocasional que mejora con la dieta, sin vómitos ni». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-059,Cardiología,Regular,"Dato: «Control anual de paciente con hipertensión bien controlada, sin dolor». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-060,Dermatología,Urgente,Dato: «Erupción extensa con fiebre alta y ampollas en la boca». erupción extensa con fiebre y ampollas en mucosas. Validar humanamente.,media
+DER-061,Dermatología,Preferente,Dato: «Lunar que cambió de color y de bordes en los». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-062,Traumatología,Regular,"Dato: «Molestia leve de codo por trabajo con computador, mejora con». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-063,Cardiología,Regular,"Dato: «Control anual de paciente con hipertensión bien controlada, sin dolor». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-064,Cardiología,Regular,"Dato: «Solicita certificado de aptitud para actividad física, sin síntomas». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-065,Traumatología,Preferente,"Dato: «Dolor de hombro persistente que limita el trabajo, sin mejoría». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-066,Salud mental,Preferente,Dato: «Crisis de angustia cada semana con temor a salir de». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-067,Traumatología,Regular,"Dato: «Esguince de tobillo hace dos semanas, sin deformidad, camina con». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-068,Gastroenterología,Urgente,Dato: «Deposiciones negras y mareos desde hace tres días». posible sangrado digestivo con señal acompañante. Validar humanamente.,media
+DER-069,Traumatología,Urgente,"Dato: «Fractura expuesta de tibia tras una caída, con sangrado y». fractura expuesta. Validar humanamente.",media
+DER-070,Cardiología,Urgente,Dato: «Paciente con dolor torácico opresivo en reposo desde hace 2». dolor torácico opresivo en reposo con síntomas. Validar humanamente.,media
+DER-071,Salud mental,Preferente,"Dato: «Ánimo bajo y poco sueño desde hace tres meses, sin». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-072,Dermatología,Regular,"Dato: «Control de dermatitis atópica estable con crema, sin brotes recientes». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-073,Otra,Regular,Dato: «Evaluación de rinitis alérgica estacional». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-074,Traumatología,Regular,"Dato: «Dolor de talón al caminar desde hace meses, sin otros». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-075,Traumatología,Regular,"Dato: «Esguince de tobillo hace dos semanas, sin deformidad, camina con». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-076,Traumatología,Preferente,Dato: «Dolor de rodilla izquierda con bloqueo al caminar desde hace». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-077,Cardiología,Urgente,Dato: «Paciente con dolor torácico opresivo en reposo desde hace 2». dolor torácico opresivo en reposo con síntomas. Validar humanamente.,media
+DER-078,Cardiología,Preferente,"Dato: «Soplo cardíaco nuevo en el control, sin síntomas». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-079,Otra,Preferente,Dato: «Mareos con zumbido en el oído izquierdo y pérdida progresiva». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-080,Gastroenterología,Regular,"Dato: «Solicita colonoscopía de tamizaje a los 50 años, sin síntomas». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-081,Traumatología,Regular,"Dato: «Molestia leve de codo por trabajo con computador, mejora con». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-082,Cardiología,Urgente,Dato: «Desmayo súbito esta mañana con palpitaciones intensas». desmayo con palpitaciones. Validar humanamente.,media
+DER-083,Traumatología,Regular,"Dato: «Control posoperatorio de rodilla a los ocho meses, sin dolor». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-084,Traumatología,Urgente,Dato: «Dolor lumbar con pérdida de fuerza en ambas piernas y». pérdida de fuerza con compromiso de esfínteres. Validar humanamente.,media
+DER-085,Salud mental,Preferente,Dato: «Crisis de angustia cada semana con temor a salir de». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-086,Gastroenterología,Urgente,Dato: «Vómitos con sangre y dolor abdominal intenso desde anoche». sangrado digestivo explícito. Validar humanamente.,media
+DER-087,Gastroenterología,Preferente,Dato: «Dolor abdominal recurrente y baja de peso de 4 kg». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-088,Dermatología,Preferente,Dato: «Psoriasis extensa que no responde al tratamiento tópico y afecta». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-089,Traumatología,Urgente,Dato: «Dolor lumbar con pérdida de fuerza en ambas piernas y». pérdida de fuerza con compromiso de esfínteres. Validar humanamente.,media
+DER-090,Dermatología,Preferente,Dato: «Lunar que cambió de color y de bordes en los». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-091,Cardiología,Preferente,"Dato: «Soplo cardíaco nuevo en el control, sin síntomas». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-092,Cardiología,Preferente,"Dato: «Hipertensión que no baja con dos fármacos, con cifras de». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-093,Traumatología,Regular,"Dato: «Dolor de talón al caminar desde hace meses, sin otros». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-094,Dermatología,Regular,"Dato: «Verrugas en las manos, sin dolor ni sangrado». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-095,Salud mental,Urgente,Dato: «Refiere ideas de quitarse la vida con un plan definido». ideas suicidas con plan. Validar humanamente.,media
+DER-096,Traumatología,Preferente,Dato: «Dolor lumbar con irradiación a la pierna hace cinco semanas». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-097,Traumatología,Regular,"Dato: «Molestia leve de codo por trabajo con computador, mejora con». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-098,Traumatología,Urgente,Dato: «Dolor lumbar con pérdida de fuerza en ambas piernas y». pérdida de fuerza con compromiso de esfínteres. Validar humanamente.,media
+DER-099,Gastroenterología,Regular,"Dato: «Reflujo ocasional que mejora con la dieta, sin vómitos ni». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-100,Cardiología,Preferente,"Dato: «Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-101,Traumatología,Regular,"Dato: «Dolor de talón al caminar desde hace meses, sin otros». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-102,Otra,Regular,"Dato: «Control anual de colesterol elevado, sin síntomas». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-103,Salud mental,Regular,"Dato: «Ánimo bajo y poco sueño desde hace dos meses, sin». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-104,Dermatología,Preferente,Dato: «Psoriasis extensa que no responde al tratamiento tópico y afecta». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-105,Cardiología,Preferente,"Dato: «Hipertensión que no baja con dos fármacos, con cifras de». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-106,Otra,Revisión humana,"Dato: «Solicita certificado de aptitud para actividad física, sin síntomas». destino ambiguo o sin evidencia suficiente. Validar humanamente.",baja
+DER-107,Traumatología,Preferente,"Dato: «Dolor de hombro persistente que limita el trabajo, sin mejoría». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-108,Dermatología,Regular,Dato: «Acné leve». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-109,Dermatología,Preferente,Dato: «Lunar que cambió de color y de bordes en los». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-110,Gastroenterología,Preferente,Dato: «Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas». criterio preferente de la guía ficticia. Validar humanamente.,media
+DER-111,Otra,Regular,Dato: «Consulta por miopía y control de la vista». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-112,Otra,Regular,"Dato: «Control anual de colesterol elevado, sin síntomas». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-113,Gastroenterología,Regular,"Dato: «Solicita colonoscopía de tamizaje a los 50 años, sin síntomas». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-114,Otra,Regular,Dato: «Consulta por miopía y control de la vista». propuesta ML; sin alarma explícita detectada. Validar humanamente.,media
+DER-115,Cardiología,Preferente,"Dato: «Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos». criterio preferente de la guía ficticia. Validar humanamente.",media
+DER-116,Gastroenterología,Regular,"Dato: «Reflujo ocasional que mejora con la dieta, sin vómitos ni». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-117,Gastroenterología,Regular,"Dato: «Control de colon irritable estable, sin sangrado». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-118,Dermatología,Urgente,Dato: «Erupción extensa con fiebre alta y ampollas en la boca». erupción extensa con fiebre y ampollas en mucosas. Validar humanamente.,media
+DER-119,Traumatología,Regular,"Dato: «Esguince de tobillo hace dos semanas, sin deformidad, camina con». propuesta ML; sin alarma explícita detectada. Validar humanamente.",media
+DER-120,Cardiología,Preferente,"Dato: «Hipertensión que no baja con dos fármacos, con cifras de». criterio preferente de la guía ficticia. Validar humanamente.",media

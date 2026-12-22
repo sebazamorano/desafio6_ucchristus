@@ -88,4 +88,3 @@ Se exige: ejecución completa, 120 propuestas válidas, 8/8 urgentes protegidas 
 - errores_modelos.csv, errores_por_especialidad.csv, ejemplos_errores.csv, coeficientes_reglas.csv.
 - metadatos.json, pruebas_aceptacion.json, formato_salida.md, guia_urgencia.md, LEEME.txt.
 - README.md y salida.csv (o salida_provisional.csv, según estado).
-# desafio6_ucchristus
